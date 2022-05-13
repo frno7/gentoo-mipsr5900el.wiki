@@ -15,4 +15,4 @@ Alternatively, by applying a `patch <https://github.com/frno7/gentoo-mipsr5900el
 
 to obtain a ``mipsr5900el-unknown-linux-musl`` cross compiler. Programs compiled with Musl are typically much smaller than with GNU libc, and often also work better with `static linking <https://en.wikipedia.org/wiki/Static_library>`_.
 
-For reference, see also the Docker [[crossdev installation script|https://github.com/frno7/gentoo-mipsr5900el/blob/main/scripts/install-crossdev]].
+For reference, see the Docker [[crossdev installation script|https://github.com/frno7/gentoo-mipsr5900el/blob/main/scripts/install-crossdev]].
