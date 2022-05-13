@@ -1,0 +1,3 @@
+Installing a Docker Hub R5900 cross-compiler based on Gentoo Linux package `sys-devel/crossdev <https://packages.gentoo.org/packages/sys-devel/crossdev>`_: ::
+
+  docker run -ti --rm -v $PWD:/work frno7/gentoo-mipsr5900el
