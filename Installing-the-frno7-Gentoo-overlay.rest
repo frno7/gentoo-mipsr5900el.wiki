@@ -1,0 +1,3 @@
+The `frno7 Gentoo overlay <https://github.com/frno7/gentoo.overlay>`_ contains essential packages for the R5900.
+
+For reference, see the Docker [[frno7 repo installation script|https://github.com/frno7/gentoo-mipsr5900el/blob/main/scripts/install-frno7-repo]].
