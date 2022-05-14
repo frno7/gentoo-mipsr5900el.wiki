@@ -1,0 +1,31 @@
+Make sure that you have
+
+- a [[statically linked|https://en.wikipedia.org/wiki/Static_build]] R5900 Busybox, or begin by [[installing an R5900 Busybox with Gentoo]];
+- IOP modules for the Linux kernel, or begin by [[installing PlayStation 2 IOP modules with Gentoo]].
+
+This repository contains an |initramfs|_ directory that will used in the following. It already has the necessary ``initramfs/init`` and ``initramfs/sbin/init`` scripts. Note that whenever ``-musl`` is used in the following for a [[Musl|https://en.wikipedia.org/wiki/Musl]] compiler, this suffix can be replaced with ``-gnu`` if [[GNU libc|https://en.wikipedia.org/wiki/Glibc]] compiler is used instead.
+
+.. |initramfs| replace:: ``initramfs``
+.. _initramfs: https://github.com/frno7/gentoo-mipsr5900el/blob/main/initramfs/
+
+Now, make additional directories for the initramfs structure with
+
+```bash
+mkdir -p initramfs/{lib/firmware/ps2,bin,dev,etc,mnt,proc,root,sbin,sys,tmp,usr,usr/bin,usr/sbin,var}
+```
+
+and copy Busybox with
+
+```bash
+cp /usr/mipsr5900el-unknown-linux-musl/bin/busybox initramfs/bin/
+```
+
+Then copy the IOP modules with
+
+```bash
+cp /usr/mipsr5900el-unknown-linux-musl/lib/firmware/ps2/* initramfs/lib/firmware/ps2/
+```
+
+The initramfs now contains everything needed except for any kernel modules that, if they will be used, will be installed in the ``initramfs/lib/modules`` directory when the Linux kernel is compiled.
+
+For reference, see the [[initramfs installation script|https://github.com/frno7/gentoo-mipsr5900el/blob/main/scripts/install-initramfs]].
