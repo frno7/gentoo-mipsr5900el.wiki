@@ -26,6 +26,6 @@ Then copy the IOP modules with
 cp /usr/mipsr5900el-unknown-linux-musl/lib/firmware/ps2/* initramfs/lib/firmware/ps2/
 ```
 
-The initramfs now contains everything needed except for any kernel modules that, if they will be used, will be installed in the ``initramfs/lib/modules`` directory when the Linux kernel is compiled.
+The initramfs now contains everything needed for booting PlayStation 2 Linux, except for any kernel modules that, if they will be used, will be installed in the ``initramfs/lib/modules`` directory when the Linux kernel is compiled.
 
 For reference, see the [[initramfs installation script|https://github.com/frno7/gentoo-mipsr5900el/blob/main/scripts/install-initramfs]].
