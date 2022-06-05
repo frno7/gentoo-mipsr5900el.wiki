@@ -13,10 +13,10 @@ Note this is on a slow mirror while a faster one for Gentoo PS2 package building
 ### Linux Users
 
 Use the follow commands to write the image to a USB flash drive (currently a minimum of 8GB is required):
-`
-# tar xvf gentoo-ps2-liveusb-alpha1.tar.xz
-# sudo dd of=gentoo-ps2-liveusb-alpha1.img of=/dev/sdX status=progress
-` 
+
+`$ tar xvf gentoo-ps2-liveusb-alpha1.tar.xz`
+
+`$ sudo dd of=gentoo-ps2-liveusb-alpha1.img of=/dev/sdX status=progress` 
 
 Replace sdX with the correct name for your drive on your system i.e. /dev/sdc but make sure you write this to the correct device as dd will happily replace your main OS install with this image if you select the wrong drive.
 
@@ -28,7 +28,7 @@ Uncompress the image using [7zip](www.7-zip.org) and write the image to the flas
 
 This guide assumes you already have your PS2 softmodded but if you haven't then check out this [guide](https://www.ps2-home.com/forum/viewtopic.php?t=1248).
 
-On the PS2 use your ELF launch such wlaunchELF and navigate to the mass:// option and from there select either the NTSC or PAL elf depending on which your TV supports.
+On the PS2 use your ELF launch such as wlaunchELF and navigate to the mass:// option and from there select either the NTSC or PAL elf depending on which your TV supports.
 
 Once booted just login as root to enter the system.
 
