@@ -16,7 +16,7 @@ Use the follow commands to write the image to a USB flash drive (currently a min
 
 `$ tar xvf gentoo-ps2-liveusb-alpha1.tar.xz`
 
-`$ sudo dd of=gentoo-ps2-liveusb-alpha1.img of=/dev/sdX status=progress` 
+`$ sudo dd if=gentoo-ps2-liveusb-alpha1.img of=/dev/sdX status=progress` 
 
 Replace sdX with the correct name for your drive on your system i.e. /dev/sdc but make sure you write this to the correct device as dd will happily replace your main OS install with this image if you select the wrong drive.
 
