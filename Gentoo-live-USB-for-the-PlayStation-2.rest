@@ -5,7 +5,7 @@ Please report any issues and bugs you find to here as it will speed up developme
 Setup
 -----
 
-ownload image at http://www.immolo.co.uk/gentoo-ps2-liveusb-alpha1.tar.xz
+Download image at http://www.immolo.co.uk/gentoo-ps2-liveusb-alpha1.tar.xz
 
 Linux Users
 -----------
