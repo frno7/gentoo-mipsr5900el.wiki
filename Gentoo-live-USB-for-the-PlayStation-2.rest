@@ -32,3 +32,11 @@ This guide assumes you already have your PS2 softmodded but if you haven't then 
 On the PS2 use your ELF launch such as wlaunchELF and navigate to the ``mass://`` option and from there select either the NTSC or PAL elf depending on which your TV supports.
 
 Once booted just login as root to enter the system.
+
+Notes
+-------
+
+The original creator for Gentoo PS2 no longer has the time to finish this project off, however all notes to continue this can be found at:
+
+ * https://wiki.gentoo.org/wiki/User:Immolo/GentooPS2
+ * https://github.com/frno7/gentoo-mipsr5900el/issues/21
