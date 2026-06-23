@@ -14,4 +14,4 @@ USE="modules -tools" mipsr5900el-unknown-linux-gnu-emerge -v sys-firmware/iopmod
 and they will then be installed in the directory ``/usr/mipsr5900el-unknown-linux-gnu/lib/firmware/ps2``.
 
 
-These IRX files are to be installed as firmware in the ``lib/firmware/ps2`` directory when [[building a PlayStation 2 Linux INITRAMFS root filesystem]].
+These IRX files are to be installed as firmware in the `lib/firmware/ps2` directory when [building a PlayStation 2 Linux INITRAMFS root filesystem](https://github.com/frno7/linux/wiki/Building-a-PlayStation-2-initramfs).
